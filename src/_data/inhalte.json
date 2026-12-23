@@ -1,0 +1,42 @@
+{
+  "leistungen": [
+    { "nr": "01", "gruppe": "Planen", "titel": "Beratung", "bild": "l-beratung", "alt": "Beratungsgespräch am Laptop", "text": "Persönlich, praxisnah und ehrlich: Wir klären, was Ihr Projekt wirklich braucht – beim Neubau genauso wie beim Umbau." },
+    { "nr": "02", "gruppe": "Planen", "titel": "Aufmaß", "bild": "l-aufmass", "alt": "Zollstock und Stift auf einem Bauplan", "text": "Wir erfassen die Situation vor Ort millimetergenau – als Grundlage für Bestellung, Montage und eine saubere Abrechnung." },
+    { "nr": "03", "gruppe": "Bauen", "titel": "Montage", "bild": "l-montage", "alt": "Monteure setzen ein Fensterelement mit Saugheber ein", "text": "Fenster, Fassaden, Türen und Tore aus Holz, Kunststoff oder Aluminium – fachgerecht eingebaut, auch wenn Sie die Elemente selbst gekauft haben." },
+    { "nr": "04", "gruppe": "Bauen", "titel": "Baudienstleistungen", "bild": "l-bau", "alt": "Baustelle mit Bauplänen im Abendlicht", "text": "Renovierung, Umbau und Modernisierung – sorgfältig geplant, termingerecht umgesetzt und auf Dauer gebaut." },
+    { "nr": "05", "gruppe": "Bauen", "titel": "Gebäudesanierung", "bild": "l-sanierung", "alt": "Flur vor und nach der Sanierung", "text": "Aus alt mach schön: Wir setzen Bestandsgebäude instand, schaffen neue Räume und räumen vorher auch aus und entrümpeln." },
+    { "nr": "06", "gruppe": "Bauen", "titel": "Innenausbau & Trockenbau", "bild": "l-trockenbau", "alt": "Trockenbauwand im Rohbau und fertiger Wohnraum", "text": "Saubere Trockenbaulösungen für Wohn- und Geschäftsräume – auf Wunsch barrierefrei mit breiteren Türen und stufenlosen Übergängen." },
+    { "nr": "07", "gruppe": "Sichern", "titel": "Brandschutz", "bild": "l-brandschutz", "alt": "Brandschutztür hält Rauch im Flur zurück", "text": "Vom Brandschutzkonzept über Lieferung und Montage bis zur Abnahme: Brandschutzanlagen namhafter Hersteller aus einer Hand." },
+    { "nr": "08", "gruppe": "Energie", "titel": "Photovoltaik", "bild": "l-pv", "alt": "Einfamilienhaus mit Photovoltaikanlage auf dem Dach", "text": "Sauberer Strom vom eigenen Dach: individuelles Konzept, zügige Montage – in enger Abstimmung mit unserem Elektriker." },
+    { "nr": "09", "gruppe": "Außen", "titel": "Außenanlagen", "bild": "l-aussen", "alt": "Neue Terrasse aus Betonplatten vor einem Garten", "text": "Terrassen, Wege, Zäune und Mauern, die zum Haus passen – langlebig gebaut und schön anzusehen." }
+  ],
+  "faq": [
+    { "frage": "Warum sind Prüfung und Wartung Pflicht?", "antwort": "Landesbauordnung, die Richtlinien des DIBt und die Gebäudeversicherer schreiben vor, dass Brandschutztüren, -tore und Feststellanlagen regelmäßig geprüft werden. Ist das nicht dokumentiert, haftet im Ernstfall der Betreiber für Sach- und Personenschäden." },
+    { "frage": "Wie oft muss geprüft werden?", "antwort": "Mindestens einmal im Jahr – sofern der Zulassungsbescheid keine kürzere Frist vorgibt. Wir erinnern Sie rechtzeitig an den nächsten Termin." },
+    { "frage": "Wer darf die Prüfung durchführen?", "antwort": "Nur Sachkundige bzw. befähigte Personen. Unser Team erfüllt die Kompetenznachweise der DIN 14677 als „Fachkraft für die Instandhaltung von Feststellanlagen“." },
+    { "frage": "Wie läuft eine Prüfung ab?", "antwort": "Wir prüfen vor Ort richtlinienkonform – ob Abnahme oder jährliche Funktionsprüfung –, erkennen verschlissene Teile frühzeitig, reparieren bei Bedarf und dokumentieren alles für Ihre Unterlagen." }
+  ],
+  "produkte": [
+    { "titel": "Fenster", "bild": "p-fenster", "alt": "Wohnzimmer mit raumhohen Fenstern und Blick auf einen See", "text": "Holz, Kunststoff oder Aluminium – mit Wärme-, Schall- und Einbruchschutz.", "liste": ["Holzfenster", "Kunststofffenster", "Alu-Fenster", "Austausch im Bestand"] },
+    { "titel": "Pfosten-Riegel-Fassaden", "bild": "p-fassade", "alt": "Filigrane Glasfassade vor Wolkenhimmel", "text": "Filigrane Glasfassaden mit schlanken Pressleisten aus Stahl, Alu oder Holz.", "liste": ["Glasfassaden", "Integrierte Fenster und Türen", "Paneele"] },
+    { "titel": "Rollläden & Beschattung", "bild": "p-rolllaeden", "alt": "Moderne Wohnanlage mit Rollläden und Glasbalkonen", "text": "Sicht-, Sonnen- und Wetterschutz, der auch Wärme dämmt und Einbrecher bremst.", "liste": ["Vorbaurollladen", "Aufsatzrollladen", "Einbaurollladen", "Raffstore", "Markise"] },
+    { "titel": "Türen", "bild": "p-tueren", "alt": "Weiße Haustür in roter Fassade", "text": "Hochwertige Türen bekannter Hersteller – geplant, aufgemessen und präzise eingebaut.", "liste": ["Haustüren", "Zimmertüren", "Nebeneingangstüren", "Mehrzwecktüren", "Feuerschutztüren"] },
+    { "titel": "Regel-Air Lüftung", "bild": "p-regelair", "alt": "Gekipptes Fenster mit Vorhang", "text": "Fensterlüfter für gesundes Raumklima – gegen Feuchte und Schimmel in dichten Gebäuden.", "liste": ["Partner der Regel-air® Becks GmbH & Co. KG", "Beratung und Einbau"] },
+    { "titel": "Böden", "bild": "p-boeden", "alt": "Bodenmuster aus Holz, Vinyl und Fliese", "text": "Holz, Vinyl oder Fliese: Wir finden den passenden Belag und verlegen ihn sauber.", "liste": ["Parkett und Holz", "Design- und Vinylböden", "Fliesen"] }
+  ],
+  "ablauf": [
+    { "titel": "Beratung", "text": "Sie erzählen, was Sie vorhaben – wir hören zu, fragen nach und zeigen Möglichkeiten." },
+    { "titel": "Aufmaß", "text": "Wir messen vor Ort exakt auf und erstellen ein klares, faires Angebot." },
+    { "titel": "Planung & Bestellung", "text": "Wir planen jedes Detail und bestellen Ihre Bauelemente direkt beim Hersteller." },
+    { "titel": "Montage & Abnahme", "text": "Unser Team baut sauber und pünktlich ein – und übergibt erst, wenn alles passt." }
+  ],
+  "vorteile": [
+    "Hohe Qualitätsstandards",
+    "Pünktlich und zuverlässig",
+    "Zusammenarbeit auf Augenhöhe",
+    "Langjährige Erfahrung",
+    "Zertifiziert nach DIN 14677",
+    "Faire, transparente Preise"
+  ],
+  "themen": ["Fenster", "Türen", "Rollläden", "Brandschutz", "Prüfung & Wartung", "Sanierung", "Trockenbau", "Photovoltaik", "Außenanlagen", "Montage", "Sonstiges"]
+}
